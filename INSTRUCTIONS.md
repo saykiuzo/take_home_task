@@ -143,13 +143,12 @@ Repository must contain:
 
 We will evaluate:
 
-- System design and architecture
-- API design
 - Correctness
 - Caching strategy
 - Spatial reasoning
 - Code quality
 - Documentation clarity
+- Comit history
 
 ---
 
